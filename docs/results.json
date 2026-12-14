@@ -1,0 +1,76 @@
+{
+  "title": "Computing",
+  "intro": "The inventory keeps ownership explicit after relocation. The archived replay reconstructs only declared inputs in a temporary directory. Historical references retain their original bytes.",
+  "records": [
+    {
+      "id": "FND-01",
+      "title": "Portable evidence",
+      "value": "231",
+      "unit": "files in the archived transfer check",
+      "finding": "The air-taxi and storage projects reproduced the frozen event mission across two Python versions. Both wrong-pin controls were rejected.",
+      "limit": "This tests artifact identity for one transfer. Each producer still controls data availability and reuse.",
+      "next": "Extend reconstruction to another pair with different data rights.",
+      "field": "computing",
+      "links": {
+        "Repository": "https://github.com/alvarovillalbaa/research-contracts/blob/ad361f19438fa1e3404e1c8b7bc20379a9aaaec9/README.md",
+        "PR": "https://github.com/alvarovillalbaa/research-contracts/pull/1"
+      }
+    },
+    {
+      "id": "FND-02",
+      "title": "Execution deadlines",
+      "value": "27",
+      "unit": "tests in a suite with intermittent failures",
+      "finding": "Process-boundary failures varied across reruns. The last isolated suite failed one numeric validity subcase. The research PR remains a draft.",
+      "limit": "No timeout was relaxed. A scheduling explanation remains a hypothesis.",
+      "next": "Measure startup latency and deadline consumption in the same interpreter before changing the runtime.",
+      "field": "computing",
+      "links": {
+        "Repository": "https://github.com/alvarovillalbaa/decision-runtime/blob/78a432eee6ab4782d75f0321dacc082f88405ceb/README.md",
+        "PR": "https://github.com/alvarovillalbaa/decision-runtime/pull/2"
+      }
+    },
+    {
+      "id": "LEGACY-CYBER",
+      "title": "Photonic project inventory",
+      "value": "1",
+      "unit": "legacy owner reviewed",
+      "finding": "The current implementation covers software review. The repository name alone supplies no photonics result.",
+      "limit": "Documentation review only.",
+      "next": "Confirm future ownership from accepted scientific work before reclassification.",
+      "field": "computing",
+      "links": {
+        "Repository": "https://github.com/alvarovillalbaa/photonic-agents/blob/cf078e654e5eec7c450104a6525b5b5db98de0ea/README.md",
+        "PR": "https://github.com/alvarovillalbaa/photonic-agents/pull/2"
+      }
+    },
+    {
+      "id": "LEGACY-LOWLEVEL",
+      "title": "Low-level computing",
+      "value": "1",
+      "unit": "public owner indexed",
+      "finding": "The existing repository retained its local branch and work. Its local head identifies the baseline.",
+      "limit": "The public remote received no changes. The coordinator checks a small declared subset.",
+      "next": "Identify a reproducible component benchmark before linking it to a research comparison.",
+      "field": "computing",
+      "links": {
+        "Repository": "https://github.com/alvarovillalbaa/low-level-code-exploration/blob/d2cfa2ea3aed9ffa7383e98f0c38bf5c79ed1f9a/README.md"
+      }
+    }
+  ],
+  "chart": {
+    "title": "Declared inputs in the two-owner transfer test",
+    "scale": 231,
+    "values": [
+      [
+        "Expected files",
+        231
+      ],
+      [
+        "Reconstructed files",
+        231
+      ]
+    ],
+    "note": "The temporary export was removed after the archived flight study passed the replay and its independent audit."
+  }
+}
