@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Computing · Field studies</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#142d32;font:16px/1.53 system-ui,sans-serif}
+main{width:min(1180px,92%);margin:0 auto 5rem}header{padding:42px 0 25px;border-top:6px solid #142d32}
+h1,h2,h3,p{margin:0}h1{font:500 clamp(38px,6vw,78px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:19px 0}
+h2{font-size:22px;line-height:1.23;letter-spacing:-.025em}h3{font-size:16px}
+.intro{max-width:760px;font-size:18px}small,.tag,summary,label,.count,button{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+.top,.filters,nav,.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+a{color:#185367;text-underline-offset:.2em}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #286bcf;outline-offset:3px}
+nav{justify-content:flex-start;gap:6px}button,input{padding:11px 14px;border:1px solid #aeb8b6;border-radius:4px;background:transparent;color:inherit}
+input{max-width:100%;font-size:16px}button,summary{cursor:pointer}button[aria-pressed=true]{background:#142d32;border-color:#142d32;color:white}
+.filters{padding:18px 0;border-block:1px solid #b9c3c0}label{display:flex;align-items:center;gap:8px;max-width:100%}
+.count{display:block;margin:20px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:16px;align-items:start}
+article{--ink:#35566a;background:white;padding:22px;border:1px solid #dedfd9;border-top:4px solid var(--ink);border-radius:4px;overflow-wrap:anywhere}
+article[data-field=energy]{--ink:#94600d}article[data-field=mechanical]{--ink:#973c28}article[data-field=aerospace]{--ink:#006961}
+.tag{color:var(--ink);display:block;margin-bottom:12px}.num{font:500 36px/1.1 Georgia,serif;color:var(--ink);margin:22px 0 4px;letter-spacing:-.025em}
+.unit{display:block;color:#546465;font-size:14px;margin-bottom:14px}article p{font-size:15px}details{margin-top:16px;border-top:1px solid #e3e5e3;padding:14px 0 0}
+details p{margin:10px 0}summary{color:var(--ink)}.foot{justify-content:flex-start;font-size:14px;margin-top:18px}footer{margin-top:36px;border-top:1px solid #bcc6c2;padding-top:20px;font-size:14px}
+.chart{margin:22px 0 10px;padding:20px 22px;background:#e6eeea;border-radius:5px}.chart p{font-size:14px;margin-top:6px}
+.row{display:grid;grid-template-columns:minmax(100px,200px) 1fr 64px;gap:10px;align-items:center;font-size:14px;margin:9px 0}
+.track{background:#ceded9;height:12px}.bar{height:100%;background:#167368}.row b{text-align:right;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}@media(max-width:540px){article{padding:18px}.row{grid-template-columns:105px 1fr 46px}input{min-width:0;width:100%}header{padding-top:24px}}
+@media print{.filters,.count{display:none}article{break-inside:avoid}.grid{display:block}}
+</style><main><header>
+<div class="top"><small>Research / Field studies</small><small>01 &nbsp;·&nbsp; 14 Dec 2026</small></div>
+<h1>Computing</h1><p class="intro">The inventory keeps ownership explicit after relocation. The archived replay reconstructs only declared inputs in a temporary directory. Historical references retain their original bytes.</p>
+<section class="chart"><h3>Declared inputs in the two-owner transfer test</h3>
+<div class="row"><span>Expected files</span><div class="track"><div class="bar" style="width:100.000%"></div></div><b>231</b></div>
+<div class="row"><span>Reconstructed files</span><div class="track"><div class="bar" style="width:100.000%"></div></div><b>231</b></div>
+<p>The temporary export was removed after the archived flight study passed the replay and its independent audit.</p></section>
+</header><div class="filters"><nav aria-label="Filter records">
+<button id="expand" aria-pressed="false">Show limits</button></nav><label>Find <input type="search" placeholder="Topic or study ID"></label></div><span class="count" aria-live="polite"></span><section class="grid">
+<article data-field="computing">
+<span class="tag">computing &nbsp;/&nbsp; FND-01</span><h2>Portable evidence</h2>
+<div class="num">231</div><span class="unit">files in the archived transfer check</span>
+<p>The air-taxi and storage projects reproduced the frozen event mission across two Python versions. Both wrong-pin controls were rejected.</p><details><summary>Limits and next test</summary>
+<p>This tests artifact identity for one transfer. Each producer still controls data availability and reuse.</p><p><strong>Next test</strong> &nbsp;Extend reconstruction to another pair with different data rights.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/research-contracts/blob/ad361f19438fa1e3404e1c8b7bc20379a9aaaec9/README.md">Repository</a>
+<a href="https://github.com/alvarovillalbaa/research-contracts/pull/1">PR</a>
+</div></article>
+<article data-field="computing">
+<span class="tag">computing &nbsp;/&nbsp; FND-02</span><h2>Execution deadlines</h2>
+<div class="num">27</div><span class="unit">tests in a suite with intermittent failures</span>
+<p>Process-boundary failures varied across reruns. The last isolated suite failed one numeric validity subcase. The research PR remains a draft.</p><details><summary>Limits and next test</summary>
+<p>No timeout was relaxed. A scheduling explanation remains a hypothesis.</p><p><strong>Next test</strong> &nbsp;Measure startup latency and deadline consumption in the same interpreter before changing the runtime.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/decision-runtime/blob/78a432eee6ab4782d75f0321dacc082f88405ceb/README.md">Repository</a>
+<a href="https://github.com/alvarovillalbaa/decision-runtime/pull/2">PR</a>
+</div></article>
+<article data-field="computing">
+<span class="tag">computing &nbsp;/&nbsp; LEGACY-CYBER</span><h2>Photonic project inventory</h2>
+<div class="num">1</div><span class="unit">legacy owner reviewed</span>
+<p>The current implementation covers software review. The repository name alone supplies no photonics result.</p><details><summary>Limits and next test</summary>
+<p>Documentation review only.</p><p><strong>Next test</strong> &nbsp;Confirm future ownership from accepted scientific work before reclassification.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/photonic-agents/blob/cf078e654e5eec7c450104a6525b5b5db98de0ea/README.md">Repository</a>
+<a href="https://github.com/alvarovillalbaa/photonic-agents/pull/2">PR</a>
+</div></article>
+<article data-field="computing">
+<span class="tag">computing &nbsp;/&nbsp; LEGACY-LOWLEVEL</span><h2>Low-level computing</h2>
+<div class="num">1</div><span class="unit">public owner indexed</span>
+<p>The existing repository retained its local branch and work. Its local head identifies the baseline.</p><details><summary>Limits and next test</summary>
+<p>The public remote received no changes. The coordinator checks a small declared subset.</p><p><strong>Next test</strong> &nbsp;Identify a reproducible component benchmark before linking it to a research comparison.</p></details><div class="foot">
+<a href="https://github.com/alvarovillalbaa/low-level-code-exploration/blob/d2cfa2ea3aed9ffa7383e98f0c38bf5c79ed1f9a/README.md">Repository</a>
+</div></article>
+</section><footer>Model comparisons and evidence reviews • No physical qualification. Study links open the reviewed revisions. Private links require GitHub access.</footer></main>
+<script>
+const search=document.querySelector('input'), buttons=[...document.querySelectorAll('button[data-show]')];
+const cards=[...document.querySelectorAll('article')];
+let chosen='all';
+function filter(){
+  const words=search.value.toLowerCase().trim().split(/\s+/);
+  for(const card of cards){
+    card.hidden=(chosen!=='all' && card.dataset.field!==chosen)
+      || !words.every(term=>card.textContent.toLowerCase().includes(term));
+  }
+  for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.show===chosen));
+  const shown=cards.filter(c=>!c.hidden).length;
+  document.querySelector('.count').textContent=shown ? shown+' of '+cards.length+' records' : 'No matches. Clear the search or change fields.';
+}
+for(const button of buttons)button.addEventListener('click',()=>{chosen=button.dataset.show;filter()});
+search.addEventListener('input',filter);
+const more=document.querySelector('#expand');
+more.addEventListener('click',()=>{
+  const open=more.getAttribute('aria-pressed')!=='true';
+  document.querySelectorAll('details').forEach(d=>d.open=open);
+  more.setAttribute('aria-pressed',String(open));
+  more.textContent=open?'Collapse all':'Show limits';
+});
+filter();
+</script></html>

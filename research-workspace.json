@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "field": "computing",
+  "release": "field-studies-v1",
+  "projects": [
+    {
+      "repository": "research-contracts",
+      "id": "FND-01",
+      "commit": "ad361f19438fa1e3404e1c8b7bc20379a9aaaec9",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/research-contracts/pull/1"
+      ],
+      "studies": [],
+      "artifacts": {
+        "AGENTS.md": "12304b920900a39e069e8281f4c559316e80718fe59ecb1384ce345089355f65",
+        "docs/semantics/README.md": "29fe4323cee1aa5763d573bdccab05159674b53f9fea31f530a0b19f7344e40b",
+        "reports/method-report.md": "daa48f9e9fadfb5a6e004826d645662e0629ad676d802ff63c1be8051a3ab634",
+        "successors/manifest-closure-v0.2.0/README.md": "8a13141c70d118e7b8fdd16f9595c6abe58332bf339b507e1da216aa6dac4bbc"
+      },
+      "checks": []
+    },
+    {
+      "repository": "decision-runtime",
+      "id": "FND-02",
+      "commit": "78a432eee6ab4782d75f0321dacc082f88405ceb",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/decision-runtime/pull/2"
+      ],
+      "studies": [],
+      "artifacts": {
+        "AGENTS.md": "bda06e3996aedaf364b30be249113890cf3da594720b363a9df0127250bbd3e0",
+        "docs/release-status.json": "81f8301eaa99cc0658873626bc491c520d935ed7f7ca264f399748367d4c0c0d",
+        "docs/runtime.md": "b54bb8dccd1a21edb135beead6b52ead0d4ebab238c9666a57ee6444e08beb55",
+        "successors/bound-journal-v1/README.md": "9043b680289cc33257283b8c32771515444a0184bb9033706159d8cba62b6778"
+      },
+      "checks": []
+    },
+    {
+      "repository": "photonic-agents",
+      "id": "LEGACY-CYBER",
+      "commit": "cf078e654e5eec7c450104a6525b5b5db98de0ea",
+      "reviews": [
+        "https://github.com/alvarovillalbaa/photonic-agents/pull/2"
+      ],
+      "studies": [],
+      "artifacts": {
+        "docs/comprehensive_spec.md": "57636c75eeb860c0e2bd2f30de49090235b19938bbcce0c4408d95c3181e8b6a",
+        "docs/research-workspace-disposition.md": "c3c9f468d80f215eff2598e80f6cabd35392fba68df801b4f58b23da02c56696"
+      },
+      "checks": []
+    },
+    {
+      "repository": "low-level-code-exploration",
+      "id": "LEGACY-LOWLEVEL",
+      "commit": "d2cfa2ea3aed9ffa7383e98f0c38bf5c79ed1f9a",
+      "reviews": [],
+      "studies": [],
+      "artifacts": {
+        "Makefile": "09aee940a18c572581332e2ea579eaa8d88c84283a337dcb5ba0804343c0bea7",
+        "docs/init.md": "839b74c6e4247cbd67d778e2e1895186bbaabde3a71b4c1b304ee2e4f168333d"
+      },
+      "checks": []
+    }
+  ],
+  "evaluation": [
+    {
+      "script": "evaluation/tests.py",
+      "args": [],
+      "artifacts": {
+        "evaluation/tests.py": "eab28c2cbdcf9f12b6530ec5040134d31230c7358572650d3d29c8647e91a4db",
+        "scripts/verify_archived_study.py": "bc487beb55311e768cee0945efdf5086a0f7cb99c725025f9e97a8100cc8fea4",
+        "scripts/legacy_stage.py": "ce6833faa61ca7ac16370d8061be4dd686d0c636e48f26c742a37ec3efafb5f8",
+        "scripts/recovery_compare.py": "5f5cc08deb80223cf4a343375fe032dc6ff02c44f5990c23477c353d7c19ed5d",
+        "scripts/workspace.py": "cd53440e262a41633b0fc8e5d4deaa79d0ae9bb44c8f2190da529ff7fc355387",
+        "tests/unit/test_recovery_compare.py": "bf3a394ef1d9db52e32c5595075a93d76a82b63560a2861d77e87d2899d3c487",
+        "tests/unit/test_workspace.py": "84dfa197a9c28724e1394da7cc98f8ffddd6ee7cb42d65efb08bc5d3baa63ac4",
+        "tests/unit/test_verify_archived_study.py": "ce67c92bd7cade30a46cf2ad1b9b1231c28ebd94616e6ae5cdb8c9c7269d7234",
+        "tests/unit/test_legacy_stage.py": "21a22a574575952419571404a8607540a4dea1dd6fcd6f5da1a0a3e2131b910f"
+      }
+    }
+  ]
+}
