@@ -29,12 +29,31 @@ class CoordinatorTests(unittest.TestCase):
                             checks=[dict(script="check.py", args=[])])
         self.enterContext(patch.object(field, "HERE", self.here))
 
-    def invoke(self, *args):
+    def invoke(self, *args, evaluation=None):
         (self.here / "research-workspace.json").write_text(json.dumps({
-            "projects": [self.project], "evaluation": []
+            "projects": [self.project], "evaluation": evaluation or []
         }))
         with patch.object(sys, "argv", ["field.py", *args]), patch("builtins.print"):
             return field.main()
+
+    def test_verify_checks_all_evaluation_files_without_running_code(self):
+        script = self.here / "evaluate.py"
+        script.write_text("raise RuntimeError('must not run')\n")
+        result = self.here / "result.json"
+        result.write_text("{}")
+        artifacts = {p.name: field.digest(p) for p in (script, result)}
+        checks = [dict(script=script.name, args=[], artifacts=artifacts)]
+        with patch.object(field, "replay") as run:
+            self.assertEqual(self.invoke("verify", evaluation=checks), 0)
+            result.write_text("[]")
+            self.assertEqual(self.invoke("verify", evaluation=checks), 1)
+            result.unlink()
+            self.assertEqual(self.invoke("verify", evaluation=checks), 1)
+            self.assertEqual(self.invoke("verify", "study", evaluation=checks), 0)
+            result.write_text("{}")
+            del artifacts[script.name]
+            self.assertEqual(self.invoke("verify", evaluation=checks), 1)
+            run.assert_not_called()
 
     def test_exact_head_is_optional_but_content_is_required(self):
         self.assertEqual(self.invoke("replay"), 0)

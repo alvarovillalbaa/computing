@@ -56,6 +56,15 @@ def replay(folder, check):
         raise RuntimeError(f"{path.name} failed\n{result.stderr[-1400:]}")
 
 
+def verify_evaluation(check):
+    if check["script"] not in check["artifacts"]:
+        raise ValueError("unbound evaluation script")
+    for path, expected in check["artifacts"].items():
+        target = checked(HERE, path)
+        if not target.is_file() or digest(target) != expected:
+            raise ValueError(f"missing or changed evaluation artifact: {path}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["inventory", "verify", "replay", "run", "synthesis"])
@@ -90,15 +99,18 @@ def main():
         except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as error:
             report[name] = {"failure": str(error)}
             failures += 1
-    if not args.project and not failures and args.mode in ("run", "replay"):
+    if not args.project and args.mode in ("verify", "run", "replay"):
         for check in manifest["evaluation"]:
-            for path, expected in check["artifacts"].items():
-                if digest(checked(HERE, path)) != expected:
-                    raise ValueError(f"evaluation artifact changed: {path}")
-            if check["script"] not in check["artifacts"]:
-                raise ValueError("unbound evaluation script")
-            replay(HERE, check)
-            report[check["script"]] = {"replays": 1}
+            status = report[check["script"]] = {"replays": 0}
+            try:
+                verify_evaluation(check)
+                if not failures and args.mode in ("run", "replay"):
+                    replay(HERE, check)
+                    verify_evaluation(check)
+                    status["replays"] = 1
+            except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as error:
+                status["failure"] = str(error)
+                failures += 1
     print(json.dumps(report, indent=2))
     return int(bool(failures) and args.mode != "inventory")
 
