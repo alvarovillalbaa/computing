@@ -2,7 +2,7 @@
 
 **Can each field reproduce the inputs behind a decision?** The inventory keeps ownership explicit after relocation. The archived replay reconstructs only declared inputs in a temporary directory. Historical references retain their original bytes.
 
-[Read the findings](docs/findings.md) · [Results explorer](docs/index.html) · [Versioned sibling manifest](research-workspace.json)
+[Research questions](docs/research/portable-evidence/README.md) · [References](REFERENCES.md) · [Read the findings](docs/findings.md) · [Results explorer](docs/index.html) · [Versioned sibling manifest](research-workspace.json)
 
 Open the HTML file locally for filtering and comparisons. The catalogue works offline. Linked reports on GitHub point to the reviewed commits.
 
